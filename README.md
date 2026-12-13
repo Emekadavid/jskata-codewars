@@ -21,7 +21,8 @@ Note: The input array will always contain exactly 10 integers.
 
 [Solution link](js-files/phone_creator.js)
 
-Concepts: Slicing and String concatenation. 
+Concepts: Slicing and String concatenation.
+---
 
 <h4 align="center">Second Kata</h4>
 
@@ -37,7 +38,8 @@ determining if a character is a duplicate.
 
 [Solution link](js-files/duplicate_encoder.js)
 
-Concepts: Arrays, Strings, loops. 
+Concepts: Arrays, Strings, loops.
+---
 
 <h4 align="center">Third Kata</h4>
 
@@ -59,6 +61,7 @@ Examples:
 [Solution link](js-files/list_filtering.js)
 
 Concepts: Lists, Filtering, Loops, Data Structures
+---
 
 <h4 align="center">Fourth Kata</h4>
 
@@ -77,6 +80,7 @@ Examples:
 [Solution link](js-files/binary_addition.js)
 
 Concepts: Operations with addition operator, +; binary conversion, String conversion
+---
 
 <h4 align="center"> Fifth Kata </h4>
 
@@ -101,7 +105,8 @@ Examples:
 [Solution link](js-files/digits_play.js)
 
 
-Concepts: BigInt, Control flow (while loop, for loop), Data structures (arrays), Maths operators (modulo division, quotient division), Heuristic (sum stabilization and magnitude check)  
+Concepts: BigInt, Control flow (while loop, for loop), Data structures (arrays), Maths operators (modulo division, quotient division), Heuristic (sum stabilization and magnitude check)
+---
 
 <h4 align="center"> Sixth Kata </h4>
 
@@ -117,6 +122,7 @@ or negative, return 0. Don't double-count numbers.
 [Solution link](js-files/multiple35.js)
 
 Concepts: Control flow - loops, if statement.
+---
 
 <h4 align="center"> Seventh Kata </h4>
 
@@ -134,7 +140,8 @@ will only contain valid consecutive numbers.
 
 [Solution link](js-files/your_order.js)
 
-Concepts: Functions, Control flow, Data structures - arrays, strings, String and number manipulation. 
+Concepts: Functions, Control flow, Data structures - arrays, strings, String and number manipulation.
+---
 
 <h4 align="center"> Eighth Kata </h4>
 
@@ -147,7 +154,8 @@ k pools, or tills.
 
 [Solution link](js-files/threadpool.js)
 
-Concepts: Greedy algorithm, functions - (min, max), modulus operators, Arrays, Data structures, functions, control flow.  
+Concepts: Greedy algorithm, functions - (min, max), modulus operators, Arrays, Data structures, functions, control flow.
+---
 
 <h4 align="center">Ninth Kata</h4>
 
@@ -160,6 +168,7 @@ Task: The basic smiley has a eyes, nose and mouth. Only the nose is optional. Yo
 [Solution link](js-files/smileyfaces.js)
 
 Concepts: JS arrow functions, RegEx, Functions, Arrow methods.
+---
 
 <h4 align="center">Tenth Kata</h4>
 
@@ -171,4 +180,19 @@ Task: Given a string, take the first letter of the string, if one exists, and pu
 
 [Solution link](js-files/piglatin.js)
 
-Concepts: Arrow functions, array methods, strings. 
+Concepts: Arrow functions, array methods, strings.
+---
+
+
+<h4 align="center">Eleventh Kata</h4>
+
+A primitive hashtag generator. Quite primitive because you just have to check for word boundaries, make the first letter of every word caps while lower casing every other letter and prefix the new sentence with a "#".
+
+[Kata link](https://www.codewars.com/kata/52449b062fb80683ec000024/javascript)
+
+Task Description: From a list of words passed as a string, insert # at the front, convert the first letter of every word to Caps while all others are smallish and make sure your generated hashtag is within the 140 characters boundary, inclusive. 
+
+[Solution link](js-files/hashtaggen.js)
+
+Concepts: Type checking, short circuit logic, Arrays, early conditionals returns, variables and reassignments along with length checks.
+---
