@@ -183,7 +183,6 @@ Task: Given a string, take the first letter of the string, if one exists, and pu
 Concepts: Arrow functions, array methods, strings.
 ---
 
-
 <h4 align="center">Eleventh Kata</h4>
 
 A primitive hashtag generator. Quite primitive because you just have to check for word boundaries, make the first letter of every word caps while lower casing every other letter and prefix the new sentence with a "#".
@@ -196,3 +195,18 @@ Task Description: From a list of words passed as a string, insert # at the front
 
 Concepts: Type checking, short circuit logic, Arrays, early conditionals returns, variables and reassignments along with length checks.
 ---
+<h4 align="center">Eleventh Kata</h4>
+
+An example of using recursion to check two arrays, nested or not, for same
+structure and also same elements and not necessarily equal values of elements. Just same node and leaf structures. 
+
+[Kata link](https://www.codewars.com/kata/520446778469526ec0000001/solutions/javascript)
+
+Task Description: Complete the function/method (depending on the language) to return true/True when its argument is an array that has the same nesting structures and same corresponding length of nested arrays as the first array. 
+
+[Solution link](js-files/samestructure.js)
+
+Concepts: Adding a method to a prototype, and using this to call methods. Nested arrays recursion. Array structure comparison.  
+---
+
+
