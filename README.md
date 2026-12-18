@@ -195,7 +195,7 @@ Task Description: From a list of words passed as a string, insert # at the front
 
 Concepts: Type checking, short circuit logic, Arrays, early conditionals returns, variables and reassignments along with length checks.
 ---
-<h4 align="center">Eleventh Kata</h4>
+<h4 align="center">Twelfth Kata</h4>
 
 An example of using recursion to check two arrays, nested or not, for same
 structure and also same elements and not necessarily equal values of elements. Just same node and leaf structures. 
@@ -209,4 +209,16 @@ Task Description: Complete the function/method (depending on the language) to re
 Concepts: Adding a method to a prototype, and using this to call methods. Nested arrays recursion. Array structure comparison.  
 ---
 
+<h4 align="center">Thirteenth Kata</h4>
+
+An interesting case of looking for the trailing zeros of a factorial. The search depends on how many multiples of 5 can divide the number, then you sum up the quotients of all the multiples of 5. Quite an interesting mathematical discovery. 
+
+[Kata link](https://www.codewars.com/kata/52f787eb172a8b4ae1000a34/javascript)
+
+Task Description: Write a program that will calculate the number of trailing zeros in a factorial of a given number. 
+
+[Solution link](js-files/trailingzeros.js)
+
+Concepts: While loops. Floor functions. Differentiating a constant based on assignment in Javascript.    
+---
 
