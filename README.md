@@ -222,3 +222,18 @@ Task Description: Write a program that will calculate the number of trailing zer
 Concepts: While loops. Floor functions. Differentiating a constant based on assignment in Javascript.    
 ---
 
+<h4 align="center">Forteenth Kata</h4>
+
+This intelligent exercise involves looking for a contiguous sequence in an array that gives the max sum in the array. According to the instructions for the kata, if the elements of the array are all negative, then consider the sum to be 0 and if all positive, then do the addition of all the elements. That means they expect you to anticipate mixture of numbers which makes the kata more interesting. 
+[Kata link](https://www.codewars.com/kata/54521e9ec8e60bc4de000d6c/solutions/javascript)
+
+Task Description: The maximum sum subarray problem consists in finding the maximum sum of a contiguous subsequence in an array or list of integers: for example:
+```text
+Input: [-2, 1, -3, 4, -1, 2, 1, -5, 4]
+Output: 6 (Sum of [4, -1, 2, 1])
+```
+
+[Solution link](js-files/maxsumarrayseq.js)
+
+Concepts: Array and array elements validation check. Looping or iterating through an array. Summarizing an array using the .reduce function. 
+---
