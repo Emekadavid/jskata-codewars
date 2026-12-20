@@ -237,3 +237,24 @@ Output: 6 (Sum of [4, -1, 2, 1])
 
 Concepts: Array and array elements validation check. Looping or iterating through an array. Summarizing an array using the .reduce function. 
 ---
+
+<h4 align="center">Fifteenth Kata</h4>
+
+This Kata involves flattening a 2d array clockwise style. I did it recursively and Claude showed me an iterative interpretation. I decided to post both copies for whoever wants to study the algorithm.  
+
+[Kata link](https://www.codewars.com/kata/521c2db8ddc89b9b7a0000c1/train/javascript)
+
+Task Description: Given an n x n array, return the array elements arranged from outermost elements to the middle element, traveling clockwise.
+
+```text
+array = [[1,2,3],
+         [4,5,6],
+         [7,8,9]]
+snail(array) #=> [1,2,3,6,9,8,7,4,5]
+```
+
+[Solution link - Recursive version](js-files/snail-recursive.js).
+[Solution link - Iterative version](js-files/snail-iterative.js).
+
+Concepts: Recursion. Iterative. Array destructuring and pushing destructured array to another array.  
+---
