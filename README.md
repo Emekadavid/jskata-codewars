@@ -258,3 +258,35 @@ snail(array) #=> [1,2,3,6,9,8,7,4,5]
 
 Concepts: Recursion. Iterative. Array destructuring and pushing destructured array to another array.  
 ---
+
+<h4 align="center">Sixteenth Kata</h4>
+
+At K8 we learned how the place value system of numbers worked. Now we get to use them ourselves. In this kata challenge, we are given a number in words, our work is to convert it to a number based on their place values. Enjoy!
+
+[Kata link](https://www.codewars.com/kata/525c7c5ab6aecef16e0001a5/solutions/javascript)
+
+Task Description: In this kata we want to convert a string into an integer. The strings simply represent the numbers in words.
+
+Examples:
+
+```text
+"one" => 1
+"twenty" => 20
+"two hundred forty-six" => 246
+"seven hundred eighty-three thousand nine hundred and nineteen" => 783919
+```
+
+Additional Notes:
+
+```text
+The minimum number is "zero" (inclusively)
+The maximum number, which must be supported is 1 million (inclusively)
+The "and" in e.g. "one hundred and twenty-four" is optional, in some cases it's present and in others it's not
+All tested numbers are valid, you don't need to validate them.
+```
+
+
+[Solution link](js-files/parseInt.js).
+
+Concepts: Use of Numeric separators (1_000_000 for million). String parsing to Int. Accumulation. Array Indexing. Iteration. Regular Expressions. Object lookups. Variable scopes and mutability.
+---
