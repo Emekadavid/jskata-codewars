@@ -307,7 +307,7 @@ All inputs will be valid IPv4 addresses in the form of strings. The last address
 * With input "20.0.0.10", "20.0.1.0"  => return  246
 ```
 
-[Solution link](js-files/parseInt.js).
+[Solution link](js-files/ipv4Between.js).
 
 Concepts: Input Validation. Parsing and processing strings. Regex pattern checks. Loops and accumulators. Number conversion and positional notation. 
 ---
