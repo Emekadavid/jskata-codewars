@@ -290,3 +290,24 @@ All tested numbers are valid, you don't need to validate them.
 
 Concepts: Use of Numeric separators (1_000_000 for million). String parsing to Int. Accumulation. Array Indexing. Iteration. Regular Expressions. Object lookups. Variable scopes and mutability.
 ---
+
+<h4 align="center">Seventeenth Kata</h4>
+
+IPv$ addresses are in blocks of 4 octets and to find the span or range between two addresses we have to use the base-256 odometer formula for that. This kata requires removing the last address of the right IPv4 address, so it was done. 
+
+[Kata link](https://www.codewars.com/kata/526989a41034285187000de4/solutions/javascript)
+
+Task Description: Implement a function that receives two IPv4 addresses, and returns the number of addresses between them (including the first one, excluding the last one).
+
+All inputs will be valid IPv4 addresses in the form of strings. The last address will always be greater than the first one.
+
+```text
+* With input "10.0.0.0", "10.0.0.50"  => return   50 
+* With input "10.0.0.0", "10.0.1.0"   => return  256 
+* With input "20.0.0.10", "20.0.1.0"  => return  246
+```
+
+[Solution link](js-files/parseInt.js).
+
+Concepts: Input Validation. Parsing and processing strings. Regex pattern checks. Loops and accumulators. Number conversion and positional notation. 
+---
